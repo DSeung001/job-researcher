@@ -1,13 +1,13 @@
 [
   {
     "source": "jobkorea",
-    "at": "2026-12-03T23:23:28.643Z",
+    "at": "2026-12-04T12:37:47.182Z",
     "success": false,
     "complete": false,
-    "discovered": 2102,
-    "fetched": 514,
-    "failed": 5,
-    "filtered": 180,
+    "discovered": 2144,
+    "fetched": 411,
+    "failed": 2,
+    "filtered": 267,
     "reason": "detail-failures"
   }
 ]
